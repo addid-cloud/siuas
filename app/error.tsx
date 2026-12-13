@@ -1,0 +1,1 @@
+'use client';export default function ErrorPage({reset}:{reset:()=>void}){return <main className="fatal"><h1>Ruang kerja belum dapat dimuat.</h1><p>Periksa koneksi database dan konfigurasi server. Tidak ada perubahan yang disimpan.</p><button onClick={reset}>Coba lagi</button></main>;}
